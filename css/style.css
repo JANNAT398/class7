@@ -1,0 +1,58 @@
+*{    
+     margin: 0%;
+     padding: 0%;
+}
+a{
+     text-decoration: none;
+}
+ul,ol{
+     list-style-type: none;
+}
+nav {
+     background-color:rgb(132, 105, 8);
+
+}
+nav ul{
+     display: flex;
+     justify-content: center;
+     gap: 25px;
+     padding: 15px 0;
+}
+nav ul li a{
+     color: white;
+     font-family: "Roboto", sans-serif;
+     text-transform: uppercase;
+     font-size: 18px;
+     }
+nav ul li{
+          position: relative;
+     }
+nav ul li ul {
+     position: absolute;
+     background-color:teal;
+     width: 200px;
+     display: block;
+     padding: 10px;
+     line-height: 30px;
+     left: 50%;
+     top: 37px;
+     transform: translateX(-50%) scaleX(0);
+  transition: all linear.3s;
+
+}
+nav li:hover > ul{
+     transform: translateX(-50%) scaleX(1);
+}
+nav ul li ul li ul{
+     top: 0%;
+     left: 100%;
+     transform: translateX(0) scaleX(0) ;
+}
+nav ul li ul li:hover > ul{
+     transform: translateX(0) scaleX(1);
+}
+nav ul li{
+     background-color: chartreuse;
+     text-align: center;
+}
+
